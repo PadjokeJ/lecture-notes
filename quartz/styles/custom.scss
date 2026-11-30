@@ -1,6 +1,30 @@
 @use "./variables.scss" as *;
 @use "./base.scss";
 
+.search {
+  box-shadow: #000 5px 5px;
+}
+
+.note-properties, .graph-outer, .search, .search-bar {
+  border: 2px solid var(--lightgray);
+  border-radius: 0;
+}
+
+.note-properties, .graph-outer {
+  box-shadow: $boxShadow;
+}
+
+.note-properties-header {
+  border-bottom: 2px solid var(--lightgray);
+}
+
+.page > #quartz-body .center {
+  min-width: calc(100% - 44px);
+  max-width: calc(100% - 44px);
+  border: 2px var(--lightgray) dashed;
+  box-shadow: #000 20px 20px;
+}
+
 .callout {
   &[data-callout^="definition"], 
   &[data-callout^="définition"] {
