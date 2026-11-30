@@ -21,8 +21,26 @@
 .page > #quartz-body .center {
   min-width: calc(100% - 44px);
   max-width: calc(100% - 44px);
+  padding: 20px;
   border: 2px var(--lightgray) dashed;
   box-shadow: #000 20px 20px;
+  margin-top: 20px;
+}
+
+.search > .search-container > .search-space > :not(.ghost-text):not(.tag-suggestions) {
+  border-radius: 0;
+}
+
+.search > .search-container > .search-space > .search-layout {
+  border: 2px solid var(--lightgray);
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card {
+  border-bottom: 2px solid var(--lightgray);
+}
+
+.search > .search-container > .search-space > .search-layout[data-preview] > div:first-child {
+  border-right: 2px solid var(--lightgray);
 }
 
 .callout {
