@@ -1,0 +1,6 @@
+[submodule "submodules/ba2-EPFL"]
+	path = submodules/ba2-EPFL
+	url = git@codeberg.org:jpfister/ba2-EPFL.git
+[submodule "submodules/ba1-EPFL"]
+	path = submodules/ba1-EPFL
+	url = git@codeberg.org:jpfister/ba1-EPFL.git
