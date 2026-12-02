@@ -66,7 +66,6 @@ plugins:
       callouts: true
       mermaid: true
       parseTags: true
-      parseArrows: true
       parseBlockReferences: true
       enableInHtmlEmbed: false
       enableYouTubeEmbed: true
@@ -240,7 +239,6 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/PadjokeJ/quartz
         "Ba1 Repository": "https://codeberg.org/jpfister/ba1-EPFL"
         "Ba2 Repository": "https://codeberg.org/jpfister/ba2-EPFL"
         "EPFL Page": "https://people.epfl.ch/jonatan.pfister"
