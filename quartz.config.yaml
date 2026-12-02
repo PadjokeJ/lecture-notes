@@ -76,6 +76,18 @@ plugins:
   - source: "@quartz-community/github-flavored-markdown"
     enabled: true
     order: 40
+    options: 
+      enableSmartyPants: false
+      replacements:
+        "->": "→"
+        "-->": "⟶"
+        "=>": "⇒"
+        "==>": "⟹"
+        "<-": "←"
+        "<--": "⟵"
+        "<=": "⇐"
+        "<==": "⟸"
+        "<=>": "⟺"
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
